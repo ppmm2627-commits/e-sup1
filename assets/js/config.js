@@ -4,7 +4,7 @@
 
 // URL สำหรับเรียกใช้งาน Google Apps Script Web App API (หลังบ้าน)
 // ให้ผู้ใช้งานนำ URL ที่ได้จากการ Deploy Apps Script เป็น Web App มาวางแทนที่ค่าว่างนี้
-const GAS_API_URL = "https://script.google.com/macros/s/AKfycbxitDMKeHqOWeLLDm6r6dWrsN8r5zoJofHpqHTVt8qG6kqLs_0tvikg9xlCwWTou5m5sA/exec";
+const GAS_API_URL = "https://script.google.com/macros/s/AKfycby6NQrxDLfy-w84KIMeBSzISJlBzLTmZrN_L0ZDjfaKdTZZCcLUFO7Sb-oS_0-qcwIy2Q/exec";
 
 // ดึงไอพีสาธารณะของลูกค้าและเก็บไว้ใน sessionStorage
 if (typeof window !== 'undefined' && !sessionStorage.getItem('client_ip')) {
